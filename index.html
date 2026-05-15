@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechElites - Innovative Computer Education</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:"Aptos Display", sans-serif;
+            background:#f4fbff;
+            color:#333;
+            line-height:1.6;
+        }
+
+        /* HEADER */
+
+        header{
+            background:linear-gradient(90deg,#87ceeb,#ffa94d);
+            text-align:center;
+            padding:60px 20px;
+            color:white;
+            box-shadow:0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        header h1{
+            font-size:48px;
+            margin-bottom:10px;
+            letter-spacing:1px;
+        }
+
+        header p{
+            font-size:20px;
+        }
+
+        /* MAIN SECTION */
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:60px auto;
+        }
+
+        .intro{
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        .intro h2{
+            font-size:38px;
+            color:#ff8c42;
+            margin-bottom:15px;
+        }
+
+        .intro p{
+            font-size:18px;
+            color:#555;
+            max-width:850px;
+            margin:auto;
+        }
+
+        /* COURSES */
+
+        .course-section{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:25px;
+        }
+
+        .course-card{
+            background:white;
+            padding:28px;
+            border-radius:18px;
+            border:2px solid #d6f0ff;
+            box-shadow:0 6px 15px rgba(0,0,0,0.08);
+            transition:0.3s ease;
+        }
+
+        .course-card:hover{
+            transform:translateY(-8px);
+            border-color:#87ceeb;
+            box-shadow:0 10px 22px rgba(135,206,235,0.3);
+        }
+
+        .course-card h3{
+            color:#2b7bb9;
+            margin-bottom:14px;
+            font-size:25px;
+        }
+
+        .course-card p{
+            color:#555;
+            font-size:16px;
+        }
+
+        /* FOOTER */
+
+        footer{
+            background:#87ceeb;
+            color:white;
+            text-align:center;
+            padding:22px;
+            margin-top:60px;
+            font-size:16px;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:768px){
+
+            header h1{
+                font-size:34px;
+            }
+
+            .intro h2{
+                font-size:30px;
+            }
+
+            .intro p{
+                font-size:16px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>TechElites - Innovative Computer Education</h1>
+        <p>Near MRF Showroom, Podalada</p>
+    </header>
+
+    <!-- INTRO SECTION -->
+
+    <div class="container">
+
+        <div class="intro">
+            <h2>Build Your Digital Skills</h2>
+
+            <p>
+                TechElites provides innovative and practical computer education
+                for students and beginners. Learn modern computer skills with
+                simple teaching methods and hands-on practice.
+            </p>
+        </div>
+
+        <!-- COURSES -->
+
+        <div class="course-section">
+
+            <div class="course-card">
+                <h3>Typing Skills</h3>
+
+                <p>
+                    Improve typing speed and accuracy with professional keyboard
+                    practice and real-time exercises.
+                </p>
+            </div>
+
+            <div class="course-card">
+                <h3>Windows Basics</h3>
+
+                <p>
+                    Learn computer fundamentals, file handling, folders,
+                    settings, and essential Windows operations.
+                </p>
+            </div>
+
+            <div class="course-card">
+                <h3>MS Office Tools</h3>
+
+                <p>
+                    Master MS Word, Excel, and PowerPoint for office work,
+                    presentations, and data management.
+                </p>
+            </div>
+
+            <div class="course-card">
+                <h3>HTML Basics</h3>
+
+                <p>
+                    Understand webpage structure, HTML tags, forms,
+                    and the basics of website creation.
+                </p>
+            </div>
+
+            <div class="course-card">
+                <h3>Google Apps</h3>
+
+                <p>
+                    Learn Google Docs, Sheets, Slides, Gmail, and Drive
+                    for smart online productivity.
+                </p>
+            </div>
+
+            <div class="course-card">
+                <h3>Webpage Designing</h3>
+
+                <p>
+                    Create attractive and responsive websites using HTML,
+                    CSS, and modern design concepts.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>© 2026 TechElites - Innovative Computer Education</p>
+    </footer>
+
+</body>
+</html>
